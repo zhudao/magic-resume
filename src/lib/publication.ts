@@ -8,7 +8,7 @@ export const publicationStatusLabels: Record<"zh" | "en", Record<PublicationStat
 };
 
 export const getPublicationStatusLabel = (status: PublicationStatus, locale: string) =>
-  publicationStatusLabels[locale === "en" ? "en" : "zh"][status] || "";
+  publicationStatusLabels[locale === "en" || locale === "ar" ? "en" : "zh"][status] || "";
 
 export function normalizePublicationLayout(value?: unknown): PublicationLayout {
   return value === "compact" ? "compact" : "stacked";
@@ -221,5 +221,5 @@ export function groupPublicationsByStatus(items: Publication[], enabled: boolean
 
 export function getPublicationGroupHeading(key: PublicationGroupKey, locale: string): string {
   if (key !== "inProgress") return "";
-  return locale === "en" ? "Manuscripts Under Review / Preprints" : "在投 / 预印本";
+  return locale === "en" || locale === "ar" ? "Manuscripts Under Review / Preprints" : "在投 / 预印本";
 }

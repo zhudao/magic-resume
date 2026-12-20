@@ -13,6 +13,7 @@ import Field from "../Field";
 
 import { CustomItem as CustomItemType } from "@/types/resume";
 import ThemeModal from "@/components/shared/ThemeModal";
+import LogoSelector from "@/components/shared/LogoSelector";
 const CustomItemEditor = ({
   item,
   onSave,
@@ -39,6 +40,26 @@ const CustomItemEditor = ({
             value={item.subtitle}
             onChange={(value) => handleChange("subtitle", value)}
             placeholder="副标题"
+          />
+        </div>
+
+        <div className="bg-card rounded-xl p-3 border border-border">
+          <LogoSelector
+            logo={item.logo}
+            config={item.logoConfig}
+            onLogoChange={(logo, config) => {
+              onSave({
+                ...item,
+                logo: logo || "",
+                logoConfig: config,
+              });
+            }}
+            onConfigChange={(config) => {
+              onSave({
+                ...item,
+                logoConfig: config,
+              });
+            }}
           />
         </div>
 
@@ -107,7 +128,7 @@ const CustomItem = ({
           dragControls.start(event);
         }}
         className={cn(
-          "w-12 flex items-center justify-center border-r shrink-0 touch-none",
+          "w-12 flex items-center justify-center border-e shrink-0 touch-none",
           "border-border",
           expandedId === item.id
             ? "cursor-not-allowed"
@@ -151,7 +172,7 @@ const CustomItem = ({
             )}
           </div>
 
-          <div className="flex items-center gap-2 ml-4 shrink-0">
+          <div className="flex items-center gap-2 ms-4 shrink-0">
             <Button
               variant="ghost"
               size="sm"
