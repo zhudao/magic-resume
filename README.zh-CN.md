@@ -27,15 +27,22 @@ Magic Resume 是一个现代化的在线简历编辑器，让创建专业简历�
 
 <table>
   <tr>
-    <td width="324" align="center" valign="middle">
-      <a href="https://www.rapidproxy.io/?ref=ma">
-        <img src="./images/rapidproxy-banner.jpg" alt="Rapidproxy 全球住宅代理服务，使用 RAPID10 享 9 折" width="300" />
-      </a>
+    <td width="22%" align="center" valign="middle">
+      <a href="https://www.rapidproxy.io/?ref=ma"><img src="./images/rapidproxy-banner.jpg" alt="Rapidproxy 全球住宅代理服务，使用 RAPID10 享 9 折" width="140" /></a>
     </td>
     <td valign="middle">
-      <p><a href="https://www.rapidproxy.io/?ref=ma"><strong>Rapidproxy</strong></a> · 全球住宅代理网络</p>
-      <p>提供超过 9000 万个住宅 IP，覆盖 195 多个国家和地区，适用于数据采集、自动化和跨地区网络访问。支持 HTTP(S)、SOCKS5、IP 轮换、粘性会话和高并发请求，流量永不过期。</p>
-      <p>使用优惠码 <code>RAPID10</code> 享 <strong>9 折</strong> &nbsp;·&nbsp; <a href="https://www.rapidproxy.io/?ref=ma"><strong>立即体验 Rapidproxy →</strong></a></p>
+      <a href="https://www.rapidproxy.io/?ref=ma"><strong>Rapidproxy</strong></a> · 全球住宅代理网络<br />
+      提供超过 9000 万个住宅 IP，覆盖 195 多个国家和地区，适用于数据采集、自动化和跨地区网络访问。支持 HTTP(S)、SOCKS5、IP 轮换、粘性会话和高并发请求，流量永不过期。<br />
+      使用优惠码 <code>RAPID10</code> 享 <strong>9 折</strong> &nbsp;·&nbsp; <a href="https://www.rapidproxy.io/?ref=ma"><strong>立即体验 Rapidproxy →</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="22%" align="center" valign="middle">
+      <a href="https://88api.ai/sign-up?aff=kJBJ"><img src="./images/88api-banner.png" alt="88API Token聚合平台" width="140" /></a>
+    </td>
+    <td valign="middle">
+      <a href="https://88api.ai/sign-up?aff=kJBJ"><strong>88API Token聚合平台</strong></a> · <a href="https://88api.ai/sign-up?aff=kJBJ">注册</a><br />
+      感谢 88API Token聚合平台赞助了本项目！88API 是一家由香港企业运营并且主要面向开发者、创作者与 AI 应用用户的一站式多模型 API 平台，通过统一接口接入文本、图片、语音和视频模型，覆盖 AI 编程、智能翻译、内容创作、配音、图像生成、视频生成等常见工作流。系统 Provider中自由添加并切换，支持国际主流付款方式，可提供发票，提供企业级稳定服务。
     </td>
   </tr>
 </table>
@@ -67,6 +74,7 @@ Magic Resume 是一个现代化的在线简历编辑器，让创建专业简历�
 - 🔄 实时预览
 - 💾 自动保存
 - 🔒 硬盘级存储
+- 🌐 多语言界面：简体中文、English、العربية（RTL）
 
 ## 🛠️ 技术栈
 
@@ -159,7 +167,7 @@ docker compose up -d
 ## 🗺️ 路线图
 
 - [x] AI 辅助编写
-- [x] 多语言支持
+- [x] 多语言支持（简体中文、English、العربية / RTL）
 - [ ] 支持更多简历模板
 - [x] 更多格式导出
 - [x] 自定义模型
